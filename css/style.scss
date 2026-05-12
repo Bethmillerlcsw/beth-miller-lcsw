@@ -116,6 +116,20 @@ body .container-fluid > header {
     color: $accent-color;
 }
 
+/* Contact CTA: also has .nav-link — override nav text color so label stays visible on button */
+.navbar-light .navbar-nav .nav-link.btn-custom,
+.navbar-light .navbar-nav .nav-link.btn-custom span {
+    color: #fff;
+}
+
+.navbar-light .navbar-nav .nav-link.btn-custom:hover {
+    color: #fff;
+}
+
+.navbar-light .navbar-nav .nav-link.btn-custom::after {
+    display: none;
+}
+
 .btn-custom {
     color: #fff;
     background-color: $secondary-color;
@@ -822,6 +836,19 @@ footer {
 
     .navbar-light .navbar-nav .nav-link:hover {
         color: $accent-color;
+    }
+
+    .navbar-light .navbar-nav .nav-link.btn-custom,
+    .navbar-light .navbar-nav .nav-link.btn-custom span {
+        color: #fff;
+    }
+
+    .navbar-light .navbar-nav .nav-link.btn-custom:hover {
+        color: #fff;
+    }
+
+    .navbar-light .navbar-nav .nav-link.btn-custom::after {
+        display: none;
     }
 
     .btn-custom {
