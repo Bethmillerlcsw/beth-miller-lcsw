@@ -143,13 +143,14 @@ footer {
         width: 100%;
     }
 
-    h1 {
+    .footer-brand-name {
         color: $primary-color;
         font-family: $heading-font;
         font-size: 1.5rem;
         font-weight: 600;
         text-shadow: 1px 1px 2px rgba(0, 0, 0, .2);
         letter-spacing: -0.01em;
+        margin-bottom: 0;
     }
 
     h2 {
@@ -237,7 +238,7 @@ footer {
     );
 }
 
-.hero-area h1 {
+.hero-area .hero-headline {
     color: #fff;
     font-family: 'Atma', cursive;
     font-size: 2rem;
@@ -247,7 +248,7 @@ footer {
     z-index: 1;
 }
 
-.hero-area h1 span {
+.hero-area .hero-headline span {
     color: $accent-color;
     font-family: 'Dancing Script', cursive;
     font-size: 3rem;
@@ -265,7 +266,7 @@ footer {
     justify-content: center;
 }
 
-.intro h1 {
+.intro h2.intro-welcome {
     color: $secondary-color;
     font-family: $heading-font;
     font-size: 2.5rem;
@@ -275,7 +276,7 @@ footer {
     letter-spacing: -0.02em;
 }
 
-.intro h2 {
+.intro h3.intro-tagline {
     color: $secondary-color;
     font-family: $subheading-font;
     font-size: 1.25rem;
@@ -328,6 +329,12 @@ footer {
 
 .grid-image-wrapper {
     overflow: hidden;
+
+    picture {
+        display: block;
+        width: 100%;
+        line-height: 0;
+    }
 }
 
 .grid-image {
@@ -623,19 +630,19 @@ footer {
         margin-right: 1rem;
     }
 
-    .hero-area h1 {
+    .hero-area .hero-headline {
         font-size: 2.5rem;
     }
     
-    .hero-area h1 span {
+    .hero-area .hero-headline span {
         font-size: 3.5rem;
     }
 
-    .intro h1 {
+    .intro h2.intro-welcome {
         font-size: 3rem;
     }
     
-    .intro h2 {
+    .intro h3.intro-tagline {
         font-size: 1.75rem;
     }
 
@@ -806,12 +813,13 @@ footer {
             margin-right: 2rem;
         }
 
-        h1 {
+        .footer-brand-name {
             font-family: $heading-font;
             font-size: 2rem;
             font-size: 2vw;
             font-weight: 600;
             letter-spacing: -0.01em;
+            margin-bottom: 0;
         }
 
         h2 {
@@ -876,7 +884,7 @@ footer {
         min-height: 700px;
     }
 
-    .hero-area h1 {
+    .hero-area .hero-headline {
         color: #fff;
         font-family: 'Atma', cursive;
         font-size: 3rem;
@@ -884,7 +892,7 @@ footer {
         padding: 3rem;
     }
 
-    .hero-area h1 span {
+    .hero-area .hero-headline span {
         color: $accent-color;
         font-family: 'Dancing Script', cursive;
         font-size: 6rem;
@@ -901,7 +909,7 @@ footer {
         justify-content: center;
     }
 
-    .intro h1 {
+    .intro h2.intro-welcome {
         color: $secondary-color;
         font-family: $heading-font;
         font-size: 6rem;
@@ -910,7 +918,7 @@ footer {
         letter-spacing: -0.02em;
     }
 
-    .intro h2 {
+    .intro h3.intro-tagline {
         color: $secondary-color;
         font-family: $subheading-font;
         font-size: 2rem;
