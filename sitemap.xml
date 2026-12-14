@@ -1,67 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://www.bethmillerlcsw.com/</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/about/</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/faq/</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/forms/</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/contact/</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-client-rights-and-terms.pdf</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-consent-for-telehealth-services.pdf</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-demographic-information.pdf</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-financial-agreement-and-authorization.pdf</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-consent-to-release-information.pdf</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-self-pay.pdf</loc>
-  <lastmod>2026-01-23T05:14:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.bethmillerlcsw.com/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/about/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/adoption/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/reviews/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/faq/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/forms/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/contact/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-client-rights-and-terms.pdf</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-consent-for-telehealth-services.pdf</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-demographic-information.pdf</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-financial-agreement-and-authorization.pdf</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-consent-to-release-information.pdf</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://www.bethmillerlcsw.com/forms/downloads/beth-miller-self-pay.pdf</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.64</priority>
+  </url>
 </urlset>
