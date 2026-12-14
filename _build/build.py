@@ -258,7 +258,7 @@ def home(p):
       <div class="kicker">Therapy in Asheville, North Carolina</div>
       <h1>Find more<br><em>balance.</em></h1>
       <div class="sub">
-        <p>For you, your family, and your child, with steady support through difficult times.</p>
+        <p>For you and your family, with steady support through difficult times.</p>
         <div class="acts"><a class="btn btn-brass" href="{CAL}">Book a free consultation</a><a class="btn btn-ghost" href="#begin">How to begin</a></div>
       </div>
       <ul class="facts"><li>Accepting new clients</li><li>In person &amp; telehealth</li><li>BCBS, Aetna, Cigna &amp; more</li><li>Individuals &amp; families</li><li>Adoption support</li></ul>
@@ -549,7 +549,7 @@ def faq(p):
   <div class="wrap">
     <div class="kicker">Questions</div>
     <h1>What to <em>expect</em></h1>
-    <p>New to therapy, or comparing options in Asheville? Start here.</p>
+    <p>New to therapy or comparing options in Asheville? Start here.</p>
   </div>
 </section>
 
