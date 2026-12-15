@@ -340,7 +340,7 @@ def home(p):
       </ul>
       <div class="acts"><a class="btn btn-dark" href="{p}adoption/">Learn about adoption support</a></div>
     </div>
-    <figure class="aframe reveal"><img src="{p}img/ryunosuke-kikuno-unsplash.jpg" alt="Silhouette of a family holding hands outdoors at dusk"><figcaption>Adoption Competent Therapist · C.A.S.E. trained</figcaption></figure>
+    <figure class="aframe reveal"><div class="arch"><img src="{p}img/ryunosuke-kikuno-unsplash.jpg" alt="Silhouette of a family holding hands outdoors at dusk"></div><figcaption><span>Adoption Competent Therapist</span> <span class="sep">·</span> <span>C.A.S.E. trained</span></figcaption></figure>
   </div>
 </section>
 
